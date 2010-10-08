@@ -5,7 +5,8 @@ This service is provided to mirror the *official* osg subversion repository.
 There is hidden information on [[http://www.openscenegraph.org/projects/osg/wiki/Downloads/GIT OSG's website]] on how to use this repository.
 
 This mirror is done by this script on a git svn clone repository : osg-svn2git.sh 
-```#!/bin/sh
+```Bash
+#!/bin/sh
 LOCKFILE=/tmp/git-osg.lock
 if [ -f $LOCKFILE ]; then
 exit 
